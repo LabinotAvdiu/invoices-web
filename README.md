@@ -1,45 +1,16 @@
-# Invoices Web - Application Vue.js avec Docker
+# inkase
 
-Application Vue.js containerisée avec Docker et commandes Make.
+Inkase Craft your quotes!
 
-## Prérequis
+## Getting Started
 
-- Docker et Docker Compose installés
-- Make installé sur votre système
+This project is a starting point for a Flutter application.
 
-## Installation et lancement
+A few resources to get you started if this is your first Flutter project:
 
-### Installation des dépendances
-```bash
-make install
-```
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-### Lancer l'application
-```bash
-make up
-```
-
-L'application sera accessible à l'adresse: http://localhost:5173
-
-## Autres commandes disponibles
-
-- `make down` - Arrêter les conteneurs
-- `make clean` - Arrêter et supprimer les volumes
-- `make build` - Reconstruire l'image Docker
-- `make logs` - Voir les logs du conteneur
-
-## Structure du projet
-
-```
-.
-├── src/
-│   ├── App.vue
-│   ├── main.js
-│   └── style.css
-├── Dockerfile
-├── docker-compose.yml
-├── Makefile
-├── package.json
-└── vite.config.js
-```
-
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
